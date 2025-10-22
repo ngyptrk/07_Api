@@ -1,0 +1,48 @@
+### változók
+@protocol = http://
+@hostname = localhost
+@port = 80
+@mappa = phpalapok/07_API
+@host = {{protocol}}{{hostname}}:{{port}}/{{mappa}}
+
+
+### hangszerek
+GET {{host}}/api/instruments
+
+### hangszer by id
+GET {{host}}/api/instruments/8
+
+### hangszer post
+POST {{host}}/api/instruments
+Accept: application/json
+Content-Type: application/json
+
+{
+    "name": "hegedű",
+    "description": "blabla",
+    "brand": "brand",
+    "price": 2000,
+    "quantity": 10
+}
+
+### delete hangszer by id
+DELETE {{host}}/api/instruments/9
+
+
+### hangszer postpatch
+PATCH {{host}}/api/instruments/8
+Accept: application/json
+Content-Type: application/json
+
+{
+    "name": "caramell",
+    "quantity":30
+}
+
+### lekerdezesek
+
+###hangszernev es id abc sorrendben
+
+GET {{host}}/api/instrumentsabc
+
+
